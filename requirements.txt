@@ -1,0 +1,6 @@
+google-adk
+fastmcp
+python-dotenv
+requests
+openmeteo-requests
+streamlit>=1.35.0

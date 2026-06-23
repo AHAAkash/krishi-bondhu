@@ -1,0 +1,22 @@
+{
+  "Dhaka": {"lat": 23.8103, "lon": 90.4125},
+  "Chittagong": {"lat": 22.3569, "lon": 91.7832},
+  "Rajshahi": {"lat": 24.3636, "lon": 88.6241},
+  "Khulna": {"lat": 22.8456, "lon": 89.5403},
+  "Barisal": {"lat": 22.7010, "lon": 90.3535},
+  "Sylhet": {"lat": 24.8949, "lon": 91.8687},
+  "Rangpur": {"lat": 25.7439, "lon": 89.2752},
+  "Mymensingh": {"lat": 24.7471, "lon": 90.4203},
+  "Comilla": {"lat": 23.4607, "lon": 91.1809},
+  "Bogra": {"lat": 24.8465, "lon": 89.3778},
+  "Jessore": {"lat": 23.1664, "lon": 89.2081},
+  "Dinajpur": {"lat": 25.6217, "lon": 88.6355},
+  "Faridpur": {"lat": 23.6071, "lon": 89.8429},
+  "Tangail": {"lat": 24.2513, "lon": 89.9167},
+  "Jamalpur": {"lat": 24.9250, "lon": 89.9461},
+  "Pabna": {"lat": 24.0045, "lon": 89.2508},
+  "Kushtia": {"lat": 23.9013, "lon": 89.1205},
+  "Noakhali": {"lat": 22.8696, "lon": 91.0993},
+  "Cox's Bazar": {"lat": 21.4272, "lon": 92.0058},
+  "Narayanganj": {"lat": 23.6238, "lon": 90.5000}
+}

@@ -1,0 +1,46 @@
+{
+  "DDT": {
+    "status": "banned",
+    "reason": "Highly persistent organic pollutant, highly toxic to humans and wildlife."
+  },
+  "Heptachlor": {
+    "status": "banned",
+    "reason": "Persistent organic pollutant, carcinogen."
+  },
+  "Chlordane": {
+    "status": "banned",
+    "reason": "Persistent in environment, poses risk to human health."
+  },
+  "Endrin": {
+    "status": "banned",
+    "reason": "Highly toxic, accumulates in the food chain."
+  },
+  "Dieldrin": {
+    "status": "banned",
+    "reason": "Persistent organic pollutant, high toxicity."
+  },
+  "Aldrin": {
+    "status": "banned",
+    "reason": "Persistent organic pollutant, toxic."
+  },
+  "BHC": {
+    "status": "banned",
+    "reason": "Banned due to persistent toxic residue in food and environment."
+  },
+  "Methyl Parathion": {
+    "status": "restricted",
+    "reason": "Highly hazardous (WHO Class Ia), severe risk of poisoning."
+  },
+  "Monocrotophos": {
+    "status": "restricted",
+    "reason": "Highly hazardous, toxic to birds and humans."
+  },
+  "Carbofuran": {
+    "status": "restricted",
+    "reason": "Highly toxic to humans, birds, and aquatic life."
+  },
+  "Ethylene Dibromide": {
+    "status": "banned",
+    "reason": "Carcinogenic and highly toxic."
+  }
+}
